@@ -2,7 +2,7 @@
 
 Gerado em 27/11/2026. Leia este arquivo e `docs/REPAGINACAO.md` primeiro.
 
-**Stack:** site estático (HTML, CSS, JS), dados em `lessons/*/lesson.json`, build em Python (`tools/build_catalog.py`), publicação no GitHub Pages. **Branch de trabalho:** `claude/claude-code-capabilities-l75ppk` (sem PR; a `main` não foi alterada).
+**Stack:** site estático (HTML, CSS, JS), dados em `lessons/*/lesson.json`, build em Python (`tools/build_catalog.py`), publicação no GitHub Pages. **Branch publicada:** `main`. A branch `claude/claude-code-capabilities-l75ppk` tem um commit a mais (capa em página de mangá e `aula.html` reescrito) que ainda não entrou.
 
 ## Estado verificado
 - `python3 tools/smoke_test.py` e `node tools/test_visual_geometry.cjs` passam.
